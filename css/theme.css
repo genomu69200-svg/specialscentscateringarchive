@@ -98,14 +98,15 @@ img {max-width: 100%;}
 	text-align:center;
 }
 .navbar.navbar-inverse.navbar-static-top a:hover {
-	background:none;
+	background:#cc580c;
 	color:#fff;
 }
 .navbar-inverse .navbar-nav>.active>a,.navbar-inverse .navbar-nav>.active>a:focus {
-	background:none;
+	background:#cc580c;
 	color:#fff !important;
 }
 .navbar-inverse .navbar-nav>.active>a:hover {
+	background:#cc580c;
 	color:#fff;
 }
 .hideClass {
