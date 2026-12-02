@@ -61,6 +61,10 @@ img {max-width: 100%;}
 	margin:0 auto;
 	text-align:center;
 	float:none;
+	display:flex;
+	flex-wrap:wrap;
+	justify-content:center;
+	gap:6px;
 }
 .navbar-toggle {
 	margin-top: 14px;
